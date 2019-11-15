@@ -1,3 +1,4 @@
 ## Table of Contents
 
-<!-- toc --> 1
+* [I'm an inline-style link](https://www.google.com)
+  * asljd
