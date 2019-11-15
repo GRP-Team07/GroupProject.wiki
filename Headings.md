@@ -1,3 +1,3 @@
 # Headings
-## Literature Review
+# Literature Review
 ## Experiment Design
