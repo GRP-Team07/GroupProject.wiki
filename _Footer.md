@@ -1,1 +1,1 @@
-blah blah blah
+Group Seven is the Best!
